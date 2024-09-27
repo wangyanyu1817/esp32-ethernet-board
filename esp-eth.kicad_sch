@@ -8957,7 +8957,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_Micro-B_Amphenol_10103594-0001LF_Horizontal"
+		(property "Footprint" "Connector_USB:USB_Micro-B_MicroXNJ_C404969"
 			(at 246.888 18.034 0)
 			(effects
 				(font
@@ -9090,7 +9090,7 @@
 		(fields_autoplaced yes)
 		(uuid "2340e4bd-433f-491a-933f-7d38bc819bf5")
 		(property "Reference" "U5"
-			(at 71.8694 110.49 0)
+			(at 72.0441 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9098,8 +9098,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESP32-WROOM-32"
-			(at 71.8694 113.03 0)
+		(property "Value" "ESP32-WROOM-32U"
+			(at 72.0441 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
