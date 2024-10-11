@@ -38,8 +38,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 1.35,
-          "width": 0.4
+          "height": 0.95,
+          "width": 0.9
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -712,6 +712,14 @@
     [
       "e4dcbf40-bf94-45f4-ad5d-09be21ea977d",
       "ethernet"
+    ],
+    [
+      "505be627-1fd5-4112-907f-969bf7793f73",
+      "usb-uart"
+    ],
+    [
+      "45a163c7-9984-4383-a15a-45f127cf9dbb",
+      "can"
     ]
   ],
   "text_variables": {}
