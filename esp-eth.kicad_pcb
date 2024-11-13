@@ -4896,7 +4896,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C4"
-			(at 0 -1.43 360)
+			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(uuid "ed2a6d96-5d8a-49d1-bba0-3cebfa083214")
 			(effects
@@ -4907,7 +4907,7 @@
 			)
 		)
 		(property "Value" "0.1uF,10V"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "0b7c9512-f0c8-4e8d-88b6-41e07765c152")
 			(effects
@@ -5062,7 +5062,7 @@
 			(uuid "512fc5af-d337-43fb-b752-77287f8e734e")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "ce9d8d3d-2a17-4941-9f08-7f470ad13125")
 			(effects
@@ -17253,7 +17253,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R20"
-			(at 0 -1.43 90)
+			(at -0.1725 1.85 90)
 			(layer "F.SilkS")
 			(uuid "2ab4d5fd-2291-4c7a-8351-8438373fd7af")
 			(effects
@@ -20167,7 +20167,7 @@
 		(layer "Edge.Cuts")
 		(uuid "f46bbcdb-23c0-45e9-997d-2bcebaddc618")
 	)
-	(gr_text "LonYu\nEworld\nEsp32 IO控制主板\n54729z_y320_241011"
+	(gr_text "LonYu\nEworld\nEsp32 IO控制主板\n54729z_y320_241113"
 		(at 179.59 61.64 0)
 		(layer "B.SilkS")
 		(uuid "8ab11af8-d62f-4afd-b6a2-8181188fc578")
@@ -20187,6 +20187,18 @@
 			(font
 				(size 1 1)
 				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "CAN-L  CAN-H\n"
+		(at 172.42 81.49 90)
+		(layer "F.SilkS")
+		(uuid "b108b438-3659-4e88-85a8-26bb481cc228")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
 			)
 			(justify left bottom)
 		)
