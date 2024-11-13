@@ -2326,6 +2326,7 @@
 	)
 	(label "D+"
 		(at 87.63 62.23 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2378,6 +2379,7 @@
 	)
 	(label "D-"
 		(at 87.63 64.77 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)

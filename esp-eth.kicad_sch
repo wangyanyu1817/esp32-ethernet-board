@@ -6,9 +6,9 @@
 	(paper "A4")
 	(title_block
 		(title "esp ethernet board")
-		(date "2024-06-20")
-		(rev "v0.0.1")
-		(company "eworld")
+		(date "2024-11-13")
+		(rev "v0.1.1")
+		(company "LonYu")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x02_Pin"
@@ -4381,6 +4381,12 @@
 		(uuid "e6be02e3-2fcd-400b-b68a-ed33e29bf49d")
 	)
 	(junction
+		(at 222.25 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f04f0a49-e9d7-49d5-9019-3649e6c53287")
+	)
+	(junction
 		(at 226.06 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4469,10 +4475,6 @@
 		(uuid "ab6c7eba-d9ae-4cc5-9121-1cb79419b84e")
 	)
 	(no_connect
-		(at 85.09 168.91)
-		(uuid "ae1b457d-4fed-430f-bad5-282d571460fe")
-	)
-	(no_connect
 		(at 85.09 176.53)
 		(uuid "b4faf028-21ca-4450-b968-fe3de52a999d")
 	)
@@ -4495,6 +4497,10 @@
 	(no_connect
 		(at 54.61 151.13)
 		(uuid "f9833da5-11ef-4bb7-bca0-bd726182913d")
+	)
+	(no_connect
+		(at 85.09 133.35)
+		(uuid "f9acfb0f-4691-464a-bc39-166e360f74c1")
 	)
 	(wire
 		(pts
@@ -4748,7 +4754,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 95.25) (xy 226.06 97.79)
+			(xy 226.06 90.17) (xy 226.06 97.79)
 		)
 		(stroke
 			(width 0)
@@ -4808,7 +4814,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 106.68) (xy 229.87 106.68)
+			(xy 218.44 106.68) (xy 229.87 106.68)
 		)
 		(stroke
 			(width 0)
@@ -4828,7 +4834,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 109.22) (xy 226.06 109.22)
+			(xy 218.44 109.22) (xy 226.06 109.22)
 		)
 		(stroke
 			(width 0)
@@ -4905,6 +4911,16 @@
 			(type default)
 		)
 		(uuid "4c7e1044-5d27-4931-beab-9487a970cf05")
+	)
+	(wire
+		(pts
+			(xy 222.25 114.3) (xy 232.41 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d6f30a8-7a8a-4273-8cf9-9f3b6820eebc")
 	)
 	(wire
 		(pts
@@ -5068,6 +5084,16 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 105.41) (xy 222.25 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61b50a3f-1503-449f-9b53-4ed4bc22bdd2")
+	)
+	(wire
+		(pts
 			(xy 166.37 116.84) (xy 168.91 116.84)
 		)
 		(stroke
@@ -5218,7 +5244,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 99.06) (xy 245.11 100.33)
+			(xy 245.11 95.25) (xy 245.11 100.33)
 		)
 		(stroke
 			(width 0)
@@ -5345,6 +5371,16 @@
 			(type default)
 		)
 		(uuid "889a2928-a3b5-4295-808e-5de716c4e552")
+	)
+	(wire
+		(pts
+			(xy 218.44 114.3) (xy 222.25 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89b19ddb-7ccb-46bc-abcd-a3506b091724")
 	)
 	(wire
 		(pts
@@ -5535,16 +5571,6 @@
 			(type default)
 		)
 		(uuid "b069ba33-a9c8-4649-acf2-fc27a95cd3b1")
-	)
-	(wire
-		(pts
-			(xy 86.36 133.35) (xy 85.09 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1065f71-46fe-4cf4-917a-db03fc79c090")
 	)
 	(wire
 		(pts
@@ -5775,6 +5801,26 @@
 			(type default)
 		)
 		(uuid "dd21ecbf-20b5-42d6-b374-40dce254d78b")
+	)
+	(wire
+		(pts
+			(xy 86.36 168.91) (xy 85.09 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd9e1a9b-be03-4efb-a7ce-c414031cf312")
+	)
+	(wire
+		(pts
+			(xy 222.25 97.79) (xy 226.06 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddf0af9d-c71a-42bf-9858-02998cbf03bc")
 	)
 	(wire
 		(pts
@@ -6244,6 +6290,28 @@
 			)
 		)
 	)
+	(global_label "SCL"
+		(shape input)
+		(at 86.36 138.43 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1e72a433-5672-4245-9a74-386537a8526f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 92.8528 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "EMAC_RX_DRV"
 		(shape input)
 		(at 86.36 166.37 0)
@@ -6610,7 +6678,7 @@
 	)
 	(global_label "~{INT}"
 		(shape input)
-		(at 232.41 114.3 180)
+		(at 218.44 114.3 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6620,7 +6688,7 @@
 		)
 		(uuid "466d40b6-c329-4417-9c54-9d9a7a24742b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 226.5219 114.3 0)
+			(at 212.5519 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6697,6 +6765,28 @@
 		(uuid "4a06ed2e-5630-4871-8d31-856075b1b74e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 265.6333 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "~{INT}"
+		(shape input)
+		(at 86.36 168.91 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4ed75066-58cc-484d-b16e-0f1c60c07107")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 92.2481 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6963,28 +7053,6 @@
 			)
 		)
 	)
-	(global_label "SCL"
-		(shape input)
-		(at 86.36 133.35 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "64546b6f-0a70-4303-9c5b-5f37660b52da")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.8528 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "EMAC_RESET"
 		(shape input)
 		(at 166.37 43.18 180)
@@ -7135,7 +7203,7 @@
 	)
 	(global_label "SCL"
 		(shape input)
-		(at 223.52 106.68 180)
+		(at 218.44 106.68 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7145,7 +7213,7 @@
 		)
 		(uuid "88998ca7-43b7-4778-a9fd-463e6866a976")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 217.0272 106.68 0)
+			(at 211.9472 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7253,28 +7321,6 @@
 			)
 		)
 	)
-	(global_label "~{INT}"
-		(shape input)
-		(at 86.36 138.43 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a217e760-1354-45b1-92c6-a418947f9c91")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.2481 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "EMAC_TXD1"
 		(shape input)
 		(at 86.36 156.21 0)
@@ -7331,7 +7377,7 @@
 	)
 	(global_label "SDA"
 		(shape bidirectional)
-		(at 223.52 109.22 180)
+		(at 218.44 109.22 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7341,7 +7387,7 @@
 		)
 		(uuid "a5cd8cb6-279f-42c7-acff-e9c93c1e9cc8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 215.8554 109.22 0)
+			(at 210.7754 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8035,7 +8081,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 226.06 95.25 0)
+		(at 226.06 90.17 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8043,7 +8089,7 @@
 		(dnp no)
 		(uuid "02929c5f-0810-46f7-912a-9e05a9a98abe")
 		(property "Reference" "#PWR048"
-			(at 226.06 99.06 0)
+			(at 226.06 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8052,7 +8098,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 229.362 93.726 0)
+			(at 229.362 88.646 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8060,7 +8106,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 226.06 95.25 0)
+			(at 226.06 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8069,7 +8115,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 95.25 0)
+			(at 226.06 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8078,7 +8124,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 226.06 95.25 0)
+			(at 226.06 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8955,17 +9001,16 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VBUS")
-		(at 245.11 99.06 0)
+		(lib_id "power:VCC")
+		(at 245.11 95.25 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5be88ba3-8553-4b64-898b-597a5aed3725")
+		(uuid "570dc79b-9ec7-48c5-b0e9-e2695b4df34d")
 		(property "Reference" "#PWR023"
-			(at 245.11 102.87 0)
+			(at 245.11 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8973,8 +9018,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "VBUS"
-			(at 245.11 93.98 0)
+		(property "Value" "VCC"
+			(at 248.412 93.726 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8982,7 +9027,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 245.11 99.06 0)
+			(at 245.11 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8991,7 +9036,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 245.11 99.06 0)
+			(at 245.11 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9000,7 +9045,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 245.11 99.06 0)
+			(at 245.11 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9009,7 +9054,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b9d07703-a6fc-41aa-ab94-8526a27795ab")
+			(uuid "7b74c727-27bd-471b-a0d8-2dad4284b143")
 		)
 		(instances
 			(project "esp-eth"
@@ -9502,6 +9547,75 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 255.27 100.33 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "98482ff8-58d8-4c83-af85-c92beff6b670")
+		(property "Reference" "C4"
+			(at 253.492 96.774 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF,10V"
+			(at 256.032 96.774 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 259.08 99.3648 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 255.27 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 255.27 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "07076c25-812c-48c8-a805-1a505771ba51")
+		)
+		(pin "2"
+			(uuid "062c12a0-ca6e-4bab-9525-c90bf5c34860")
+		)
+		(instances
+			(project "esp-eth"
+				(path "/b06913bc-442b-428c-ac26-90dff88cc099"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VCC")
 		(at 30.48 63.5 90)
 		(unit 1)
@@ -9897,7 +10011,7 @@
 		(dnp no)
 		(uuid "a94672ac-9672-46aa-adb6-1b3121681007")
 		(property "Reference" "R14"
-			(at 219.964 100.584 0)
+			(at 220.472 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9906,7 +10020,7 @@
 			)
 		)
 		(property "Value" "10k,1%"
-			(at 217.424 103.124 0)
+			(at 219.202 91.948 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9951,6 +10065,75 @@
 			(project "esp-eth"
 				(path "/b06913bc-442b-428c-ac26-90dff88cc099"
 					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 222.25 101.6 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "aea59779-c0c5-489d-85c0-747fc3e4f04a")
+		(property "Reference" "R21"
+			(at 216.154 100.584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "4.7K"
+			(at 215.392 103.124 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 224.028 101.6 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 222.25 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 222.25 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "810fb9b2-13f5-4f43-bb1b-5ef2e0ebe812")
+		)
+		(pin "2"
+			(uuid "afd9cf21-2d51-4ba5-aa8d-b077c1c18e0e")
+		)
+		(instances
+			(project "esp-eth"
+				(path "/b06913bc-442b-428c-ac26-90dff88cc099"
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -10415,73 +10598,6 @@
 			(project "esp-eth"
 				(path "/b06913bc-442b-428c-ac26-90dff88cc099"
 					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 255.27 100.33 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d8f221d8-74e9-4d21-b86a-10ce0293b2b5")
-		(property "Reference" "C2"
-			(at 255.016 94.234 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF,16V"
-			(at 255.27 96.52 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 259.08 99.3648 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 255.27 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 255.27 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "c551ea64-fb97-4d1c-8563-91e7fbc2257c")
-		)
-		(pin "1"
-			(uuid "b0d57a97-13de-413b-9848-246ab75ad3ca")
-		)
-		(instances
-			(project "esp-eth"
-				(path "/b06913bc-442b-428c-ac26-90dff88cc099"
-					(reference "C2")
 					(unit 1)
 				)
 			)
