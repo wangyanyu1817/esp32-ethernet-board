@@ -6,9 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "esp ethernet board")
-		(date "2024-11-13")
-		(rev "v0.1.1")
+		(date "2025-01-21")
+		(rev "v0.1.2")
 		(company "LonYu")
+		(comment 1 "LAN8720增加晶振")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x02_Pin"
@@ -5004,6 +5005,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 59.69) (xy 168.91 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57d63c34-ff89-4310-9ed8-77d2cf894c40")
+	)
+	(wire
+		(pts
 			(xy 40.64 44.45) (xy 52.07 44.45)
 		)
 		(stroke
@@ -5821,6 +5832,16 @@
 			(type default)
 		)
 		(uuid "ddf0af9d-c71a-42bf-9858-02998cbf03bc")
+	)
+	(wire
+		(pts
+			(xy 167.64 55.88) (xy 168.91 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ded17398-80bf-4623-a44a-61b7d6993461")
 	)
 	(wire
 		(pts
@@ -6991,6 +7012,38 @@
 	)
 	(global_label "BOOT"
 		(shape input)
+		(at 166.37 59.69 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6225dcbe-cecf-463e-a519-39250aa8fff8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 158.4862 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "插入图纸页参考" "${INTERSHEET_REFS}"
+			(at 166.37 61.8808 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "BOOT"
+		(shape input)
 		(at 99.695 39.37 180)
 		(fields_autoplaced yes)
 		(effects
@@ -7087,7 +7140,7 @@
 	)
 	(global_label "XTAL1/CLKIN"
 		(shape input)
-		(at 168.91 55.88 180)
+		(at 167.64 55.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7096,7 +7149,7 @@
 		)
 		(uuid "742192fb-5da2-40ff-8c5a-005a25339ab5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 168.91 55.88 0)
+			(at 167.64 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8608,6 +8661,12 @@
 			(project "callbox-ethernet"
 				(path "/9538e4ed-27e6-4c37-b989-9859dc0d49e8"
 					(reference "C6")
+					(unit 1)
+				)
+			)
+			(project "esp-eth"
+				(path "/b06913bc-442b-428c-ac26-90dff88cc099"
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -10875,6 +10934,12 @@
 					(unit 1)
 				)
 			)
+			(project "esp-eth"
+				(path "/b06913bc-442b-428c-ac26-90dff88cc099"
+					(reference "U1")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -11773,6 +11838,16 @@
 				(justify left)
 			)
 			(uuid "ded8a2df-85e9-4863-a7d2-d1fe419440c2")
+		)
+		(pin "CLKOUT" output
+			(at 168.91 59.69 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "1be9b3cc-e4a0-4f5a-8e9a-cdcf75584864")
 		)
 		(instances
 			(project "esp-eth"
