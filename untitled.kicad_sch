@@ -5065,7 +5065,6 @@
 	(hierarchical_label "RMII_TXD1"
 		(shape input)
 		(at 209.55 74.93 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5077,7 +5076,6 @@
 	(hierarchical_label "CLKOUT"
 		(shape output)
 		(at 218.44 125.73 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5089,7 +5087,6 @@
 	(hierarchical_label "RMII_TXD0"
 		(shape input)
 		(at 209.55 72.39 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5101,7 +5098,6 @@
 	(hierarchical_label "ETH_RESET"
 		(shape input)
 		(at 209.55 97.79 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5113,7 +5109,6 @@
 	(hierarchical_label "RMII_RXD1"
 		(shape input)
 		(at 209.55 82.55 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5125,7 +5120,6 @@
 	(hierarchical_label "ETH_MDC"
 		(shape input)
 		(at 209.55 92.71 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5137,7 +5131,6 @@
 	(hierarchical_label "ETH_MDIO"
 		(shape input)
 		(at 209.55 90.17 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5149,7 +5142,6 @@
 	(hierarchical_label "XTAL1/CLKIN"
 		(shape input)
 		(at 184.15 127 270)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5161,7 +5153,6 @@
 	(hierarchical_label "RMII_CRS_DV"
 		(shape input)
 		(at 209.55 87.63 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5173,7 +5164,6 @@
 	(hierarchical_label "XTAL1/CLKIN"
 		(shape input)
 		(at 201.93 105.41 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5185,7 +5175,6 @@
 	(hierarchical_label "RMII_TX_EN"
 		(shape input)
 		(at 209.55 77.47 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5197,7 +5186,6 @@
 	(hierarchical_label "RMII_RXD0"
 		(shape input)
 		(at 209.55 80.01 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
