@@ -10,7 +10,7 @@
 	(title_block
 		(title "esp-ethernet-board")
 		(date "2025-04-18")
-		(rev "V0.2.5")
+		(rev "V0.2.6")
 		(company "LonYu")
 	)
 	(layers
@@ -1345,7 +1345,7 @@
 				)
 			)
 		)
-		(property "Value" "USB_C_Receptacle_USB2.0_16P"
+		(property "Value" "TYPE-C 16PIN 5A 143"
 			(at 0 5 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21836,7 +21836,7 @@
 		(layer "Edge.Cuts")
 		(uuid "f46bbcdb-23c0-45e9-997d-2bcebaddc618")
 	)
-	(gr_text "LonYu\nEworld\nEsp32 IO控制主板\n2025-04-18\nV0.2.5\n54729z_y320_250418"
+	(gr_text "LonYu\nEworld\nEsp32 IO控制主板\n2025-04-18\nV0.2.6\n54729z_y320_250418"
 		(at 179.325 63.475 0)
 		(layer "B.SilkS")
 		(uuid "8ab11af8-d62f-4afd-b6a2-8181188fc578")
