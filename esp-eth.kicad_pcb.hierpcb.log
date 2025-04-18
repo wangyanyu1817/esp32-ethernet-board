@@ -1,0 +1,91 @@
+Plugin v0.0.1 running on KiCad 8.0.8 and Python 3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0] on linux.
+Config file /home/wyy/project/esp32/esp32-ethernet-board/esp-eth.kicad_pcb.hierpcb.json not found. Creating new one.
+Imported /home/wyy/project/esp32/esp32-ethernet-board/esp-eth.kicad_pcb, with 83 footprints, 843 tracks, and 12 drawings.
+根目录 (+ PCB /home/wyy/project/esp32/esp32-ethernet-board/esp-eth.kicad_pcb)
+├─ can
+├─ usb-uart
+├─ ethernet
+PCB /home/wyy/project/esp32/esp32-ethernet-board/esp-eth.kicad_pcb
+  /010840b8: H1
+  /505be627/dfcd0adf: R27
+  /505be627/8296bbc7: R26
+  /505be627/fc1b1721: J1
+  /5e30c8cb: D2
+  /e4dcbf40/d8c7eb75: C23
+  /e4dcbf40/7ea0cd4a: R11
+  /45a163c7/9a26689f: FL4
+  /e4dcbf40/fd89c0e7: C19
+  /505be627/3f134488: C1
+  /e4dcbf40/29a9c96c: C11
+  /505be627/8a908ebd: R5
+  /198834b5: C2
+  /e4dcbf40/3d4346af: R24
+  /b60dd92b: H4
+  /45a163c7/1a98905a: C218
+  /505be627/35a4fdf9: R3
+  /e4dcbf40/45060c17: R13
+  /e4dcbf40/9f4247f6: C10
+  /e4dcbf40/82dd0ced: R22
+  /23b1def0: R19
+  /bb3985b2: J4
+  /f26360d5: R18
+  /e4dcbf40/0ceb48f0: C14
+  /a6994b93: D3
+  /e4dcbf40/2ef37b4d: R15
+  /1359766a: R6
+  /e4dcbf40/976b94da: X1
+  /98482ff8: C4
+  /505be627/34e1838d: C7
+  /e4dcbf40/50b19481: R7
+  /e4dcbf40/32a90e7d: C12
+  /45a163c7/cd9799b2: C217
+  /505be627/00490691: U2
+  /e4dcbf40/1d993083: L1
+  /e4dcbf40/0c82e8a9: C20
+  /6a43e8bf: SW3
+  /e4dcbf40/81bed5d3: C15
+  /e4dcbf40/1f6ce4e9: C24
+  /45a163c7/80d5a707: C216
+  /45a163c7/cac7300a: D33
+  /e4dcbf40/1996ba88: R16
+  /6d20fcdf: H3
+  /505be627/7b66e94c: R4
+  /e4dcbf40/7138f4a1: R9
+  /2340e4bd: U5
+  /e4dcbf40/eef4ae04: C16
+  /505be627/c7b6b4e3: R2
+  /e4dcbf40/c3d2f8e6: C13
+  /45a163c7/0bd53fb1: U96
+  /fb64d977: D1
+  /e4dcbf40/654ab59c: R12
+  /e4dcbf40/0f5db4b3: R17
+  /505be627/37655f45: R1
+  /f398c5fb: U1
+  /45a163c7/5d23c3b3: R390
+  /e4dcbf40/d38080cc: R8
+  /a94672ac: R14
+  /45a163c7/3ea5ebc0: C215
+  /e4dcbf40/ed49f4e3: R23
+  /9cd6ce05: J2
+  /aea59779: R21
+  /e4dcbf40/989e75cb: R25
+  /e4dcbf40/3db5d6ea: U4
+  /f8675ca6: C5
+  /e4dcbf40/5a1b8f76: R10
+  /fdd2d119: C3
+  /505be627/5a2fdd5b: C25
+  /e4dcbf40/d9639834: J3
+  /f69a0f4d: U3
+  /505be627/9da1b273: C8
+  /75e4a591: R20
+  /e4dcbf40/b15c9c91: C18
+  /505be627/17cc1121: Q1
+  /e4dcbf40/e59623eb: C17
+  /9b8fb2fd: C28
+  /505be627/59b226c2: Q2
+  /e4dcbf40/67747416: C9
+  /edc011b2: C26
+  /505be627/235707ab: SW2
+  /505be627/e41550c3: SW1
+  /45a163c7/9f48a28b: R389
+  /2a2d8c7f: H2
