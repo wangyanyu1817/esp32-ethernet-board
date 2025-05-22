@@ -1,4 +1,4 @@
-24689192918483889
+24690938923470966
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -65813,6 +65813,13 @@ Yellow 5381 Series LED
 0
 2
 2
+L_CommonModeChoke_TDK_ACT45B-101-2P-TL003
+L_CommonModeChoke_TDK_ACT45B-101-2P-TL003
+TDK ACM2520 common-mode filter, SMD, 2x2.5mm, height 1.2mm https://product.tdk.com/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_commercial_signal_acm2520_en.pdf
+ACM2520 common-mode filter 4 pin
+0
+4
+4
 Module
 A20_OLINUXINO_LIME2
 A20 Olinuxino LIME2, 1.2GHz, 512-1024MB RAM, Micro-SD, NAND or eMMC, 1000Mbit Ethernet

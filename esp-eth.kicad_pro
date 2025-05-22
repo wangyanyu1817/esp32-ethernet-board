@@ -59,13 +59,34 @@
         }
       ],
       "drc_exclusions": [
-        "copper_edge_clearance|104595000|108805000|66c2b79f-75dc-460c-bc96-fccd64aca0f3|629c89cd-21e1-4954-8ba5-41cf19e5edc9",
-        "copper_edge_clearance|113235000|108805000|66c2b79f-75dc-460c-bc96-fccd64aca0f3|02c014e5-f3ff-40ae-be23-bcdc851c230a",
-        "copper_edge_clearance|173000000|108240000|66c2b79f-75dc-460c-bc96-fccd64aca0f3|c120a8fd-cf6b-4003-9392-918a0e72c7d4",
-        "hole_clearance|105865000|104185000|2ff3ab2b-e1bd-4493-a4b2-997355565ba8|bba58ca4-8def-47eb-9da6-2f095f3ebd86",
-        "hole_clearance|105865000|104185000|a8fd92b7-84bf-4cc8-95b7-f00c47fcadcf|bba58ca4-8def-47eb-9da6-2f095f3ebd86",
-        "hole_clearance|111965000|104185000|ad8166da-ea99-4ab5-8fd9-bbdc94193509|b00e258b-b051-47d2-9173-6ab478ca4e38",
-        "hole_clearance|111965000|104185000|f0700022-084f-4f42-b1bd-b3708c3d240c|b00e258b-b051-47d2-9173-6ab478ca4e38"
+        [
+          "copper_edge_clearance|104595000|108805000|66c2b79f-75dc-460c-bc96-fccd64aca0f3|629c89cd-21e1-4954-8ba5-41cf19e5edc9",
+          ""
+        ],
+        [
+          "copper_edge_clearance|113235000|108805000|66c2b79f-75dc-460c-bc96-fccd64aca0f3|02c014e5-f3ff-40ae-be23-bcdc851c230a",
+          ""
+        ],
+        [
+          "copper_edge_clearance|173000000|108240000|66c2b79f-75dc-460c-bc96-fccd64aca0f3|c120a8fd-cf6b-4003-9392-918a0e72c7d4",
+          ""
+        ],
+        [
+          "hole_clearance|105865000|104185000|2ff3ab2b-e1bd-4493-a4b2-997355565ba8|bba58ca4-8def-47eb-9da6-2f095f3ebd86",
+          ""
+        ],
+        [
+          "hole_clearance|105865000|104185000|a8fd92b7-84bf-4cc8-95b7-f00c47fcadcf|bba58ca4-8def-47eb-9da6-2f095f3ebd86",
+          ""
+        ],
+        [
+          "hole_clearance|111965000|104185000|ad8166da-ea99-4ab5-8fd9-bbdc94193509|b00e258b-b051-47d2-9173-6ab478ca4e38",
+          ""
+        ],
+        [
+          "hole_clearance|111965000|104185000|f0700022-084f-4f42-b1bd-b3708c3d240c|b00e258b-b051-47d2-9173-6ab478ca4e38",
+          ""
+        ]
       ],
       "meta": {
         "version": 2
@@ -77,16 +98,19 @@
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
         "courtyards_overlap": "error",
+        "creepage": "error",
         "diff_pair_gap_out_of_range": "error",
         "diff_pair_uncoupled_length_too_long": "error",
         "drill_out_of_range": "error",
         "duplicate_footprints": "warning",
         "extra_footprint": "warning",
         "footprint": "error",
+        "footprint_filters_mismatch": "ignore",
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
         "hole_clearance": "error",
         "hole_near_hole": "error",
+        "hole_to_hole": "error",
         "holes_co_located": "warning",
         "invalid_outline": "error",
         "isolated_copper": "warning",
@@ -97,9 +121,11 @@
         "lib_footprint_mismatch": "warning",
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
+        "mirrored_text_on_front_layer": "warning",
         "missing_courtyard": "ignore",
         "missing_footprint": "warning",
         "net_conflict": "warning",
+        "nonmirrored_text_on_back_layer": "warning",
         "npth_inside_courtyard": "ignore",
         "padstack": "warning",
         "pth_inside_courtyard": "ignore",
@@ -111,10 +137,13 @@
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
         "text_height": "warning",
+        "text_on_edge_cuts": "error",
         "text_thickness": "warning",
         "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
+        "track_angle": "error",
         "track_dangling": "warning",
+        "track_segment_length": "error",
         "track_width": "error",
         "tracks_crossing": "error",
         "unconnected_items": "error",
@@ -127,6 +156,7 @@
         "min_clearance": 0.0,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
+        "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
@@ -144,10 +174,11 @@
       },
       "teardrop_options": [
         {
-          "td_onpadsmd": true,
+          "td_onpthpad": true,
           "td_onroundshapesonly": false,
+          "td_onsmdpad": true,
           "td_ontrackend": false,
-          "td_onviapad": true
+          "td_onvia": true
         }
       ],
       "teardrop_parameters": [
@@ -230,6 +261,7 @@
       "mfg": "",
       "mpn": ""
     },
+    "layer_pairs": [],
     "layer_presets": [],
     "viewports": []
   },
@@ -424,10 +456,15 @@
       "duplicate_sheet_names": "error",
       "endpoint_off_grid": "warning",
       "extra_units": "error",
+      "footprint_filter": "ignore",
+      "footprint_link_issues": "warning",
+      "four_way_junction": "ignore",
       "global_label_dangling": "warning",
       "hier_label_mismatch": "error",
       "label_dangling": "error",
+      "label_multiple_wires": "warning",
       "lib_symbol_issues": "warning",
+      "lib_symbol_mismatch": "warning",
       "missing_bidi_pin": "warning",
       "missing_input_pin": "warning",
       "missing_power_pin": "error",
@@ -440,9 +477,14 @@
       "pin_not_driven": "error",
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
+      "same_local_global_label": "warning",
+      "similar_label_and_power": "warning",
       "similar_labels": "warning",
+      "similar_power": "warning",
       "simulation_model_issue": "ignore",
+      "single_global_label": "ignore",
       "unannotated": "error",
+      "unconnected_wire_endpoint": "warning",
       "unit_value_mismatch": "error",
       "unresolved_variable": "error",
       "wire_dangling": "error"
@@ -454,7 +496,7 @@
   },
   "meta": {
     "filename": "esp-eth.kicad_pro",
-    "version": 1
+    "version": 3
   },
   "net_settings": {
     "classes": [
@@ -469,6 +511,7 @@
         "microvia_drill": 0.1,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.3,
         "via_diameter": 0.6,
@@ -486,6 +529,7 @@
         "microvia_drill": 0.1,
         "name": "+3v3",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.6,
         "via_diameter": 1.0,
@@ -503,6 +547,7 @@
         "microvia_drill": 0.1,
         "name": "+5V",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.9,
         "via_diameter": 1.3,
@@ -520,6 +565,7 @@
         "microvia_drill": 0.1,
         "name": "signal",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.3,
         "via_diameter": 0.7,
@@ -528,12 +574,16 @@
       }
     ],
     "meta": {
-      "version": 3
+      "version": 4
     },
     "net_colors": null,
     "netclass_assignments": {
-      "Net-(D1-K)": "+5V",
-      "VCC": "+3v3"
+      "Net-(D1-K)": [
+        "+5V"
+      ],
+      "VCC": [
+        "+3v3"
+      ]
     },
     "netclass_patterns": [
       {
@@ -660,6 +710,7 @@
       ],
       "filter_string": "",
       "group_symbols": true,
+      "include_excluded_from_bom": false,
       "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
@@ -702,6 +753,7 @@
     },
     "page_layout_descr_file": "",
     "plot_directory": "",
+    "space_save_all_events": true,
     "spice_current_sheet_as_root": false,
     "spice_external_command": "spice \"%I\"",
     "spice_model_current_sheet_as_root": true,
