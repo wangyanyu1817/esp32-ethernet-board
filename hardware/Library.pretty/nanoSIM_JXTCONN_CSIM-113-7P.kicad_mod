@@ -1,0 +1,475 @@
+(footprint "nanoSIM_JXTCONN_CSIM-113-7P"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Hinged nano SIM holder, 6 pin, with normally open card detection switch to GND: https://www.cuidevices.com/product/resource/nsim-2-c.pdf")
+	(tags "SIM holder nano 4FF")
+	(property "Reference" "REF**"
+		(at 0 -8.7 0)
+		(layer "F.SilkS")
+		(uuid "7695754c-0216-4a5a-9091-0dd4270f79e4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "nanoSIM_JXTCONN_CSIM-113-7P"
+		(at 0 8.8 0)
+		(layer "F.Fab")
+		(uuid "113a7a26-3b79-4764-9bf0-dfb148ae0da8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "396e03e9-dc26-4686-bab5-0b4e3868d02d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c8d671d3-d4d9-4f6f-9884-26cbfd2ad37a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -4.45 -6.3)
+		(end 7.8 7.2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "f99a8be3-6c6f-426e-8b1a-8e2ec8f63b27")
+	)
+	(fp_rect
+		(start -5.75 -7.8)
+		(end 9 8.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "ad5aaa2a-65a9-40b9-a6d9-7c993983653a")
+	)
+	(fp_line
+		(start -3.675 -7)
+		(end -3.175 -6.35)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "154fa235-11a6-41e0-b510-cbf7de6c9ee3")
+	)
+	(fp_line
+		(start -3.175 -6.35)
+		(end -2.675 -7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "834cb625-dfc8-4e02-bf71-28274a07c2ed")
+	)
+	(fp_rect
+		(start -4.35 -6.15)
+		(end 7.65 7.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a05aa383-add5-42b9-a21f-d1bddabbe731")
+	)
+	(fp_poly
+		(pts
+			(xy -5 0.5) (xy -5 -0.7) (xy -5.3 -0.7) (xy -4.8 -1.6) (xy -4.3 -0.7) (xy -4.6 -0.7) (xy -4.6 0.5)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "6bb029b6-4fd8-4dd9-a737-a5e9cf9247e1")
+	)
+	(fp_poly
+		(pts
+			(xy 4.7 -1.6) (xy 4.7 -0.4) (xy 5 -0.4) (xy 4.5 0.5) (xy 4 -0.4) (xy 4.3 -0.4) (xy 4.3 -1.6)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a15b4c89-9d51-4b71-b3b5-de942ff26814")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -5.3 0)
+		(layer "F.Fab")
+		(uuid "9aa89384-5a53-4633-af8f-f47c8512a28d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "LOCK"
+		(at 4.5 4.8 270)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "9ea7e2be-4e6e-48a5-8af0-8543c4687074")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(fp_text user "OPEN"
+		(at -4.8 0.8 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "abb5e06b-d7bf-42e4-858b-7b5bdef4e544")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -3.345 5.4)
+		(size 0.8 0.8)
+		(drill 0.76)
+		(layers "F&B.Cu" "*.Mask")
+		(uuid "2fa198d3-c5a9-4b9c-a2e7-9ba54935e144")
+	)
+	(pad "" np_thru_hole circle
+		(at 5.155 5.4)
+		(size 0.8 0.8)
+		(drill 0.76)
+		(layers "F&B.Cu" "*.Mask")
+		(uuid "b8d4fa6f-7196-43c5-b801-b3b4e631bde7")
+	)
+	(pad "1" smd roundrect
+		(at -3.175 -6.8)
+		(size 0.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "986b52e0-962b-4520-b330-1ac7f3a02263")
+	)
+	(pad "2" smd roundrect
+		(at -0.635 -6.8)
+		(size 0.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "9498b39f-ec94-4669-9966-8c3b0a71e90e")
+	)
+	(pad "3" smd roundrect
+		(at 1.905 -6.8)
+		(size 0.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "4b5efcec-8096-4df1-baa8-1283df287924")
+	)
+	(pad "5" smd roundrect
+		(at -1.905 -6.8)
+		(size 0.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "10dd2e87-afdf-4258-99b0-d2669cc88518")
+	)
+	(pad "6" smd roundrect
+		(at 0.635 -6.8)
+		(size 0.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "e5ea0406-55ab-4779-9e95-de59e19e11c1")
+	)
+	(pad "7" smd roundrect
+		(at 3.175 -6.8)
+		(size 0.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "35298a27-8119-400e-85a6-4f427e430abf")
+	)
+	(pad "CD" smd roundrect
+		(at 4.125 -6.8)
+		(size 0.8 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "87a1773a-5457-4c3b-a873-18f39d1b5a33")
+	)
+	(pad "SH" smd roundrect
+		(at -4.845 -5.35)
+		(size 0.8 2.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1923076923)
+		(thermal_bridge_angle 45)
+		(uuid "00a0e12a-e236-4b85-8f80-9a0a3f3bc1c0")
+	)
+	(pad "SH" smd roundrect
+		(at -4.845 6.65)
+		(size 0.8 2.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1923076923)
+		(thermal_bridge_angle 45)
+		(uuid "6190fb51-0dc9-4a24-ab31-57ba0e676242")
+	)
+	(pad "SH" smd roundrect
+		(at 8.155 -5.35)
+		(size 0.8 2.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1923076923)
+		(thermal_bridge_angle 45)
+		(uuid "68926005-0012-4ebb-bfc1-3a38469720c9")
+	)
+	(pad "SH" smd roundrect
+		(at 8.155 6.65)
+		(size 0.8 2.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1923076923)
+		(thermal_bridge_angle 45)
+		(uuid "58b9c075-0e0a-4414-9159-c99f5029318c")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "aa859eda-3c04-4641-b59d-f4fc1b2c84dc")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -3.25 -3.65) (xy -3.25 -0.9) (xy -1.95 -0.9) (xy -1.95 -3.65)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "c4fa0fda-f858-4bfc-9413-7c064aa57d0e")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -2.75 2.8) (xy -2.75 6.3) (xy -0.85 6.3) (xy -0.85 2.8)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "fcf4ed7d-11f7-4ea9-8b9e-f5a7b416b5c2")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -0.9 -3.6) (xy -0.9 -0.85) (xy 0.4 -0.85) (xy 0.4 -3.6)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "828ae989-6a87-4896-8c99-87be89d4607e")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -0.5 2.8) (xy -0.5 6.3) (xy 1.4 6.3) (xy 1.4 2.8)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "649ff047-8a24-4db9-af14-040ee33a3a43")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy 1.45 -3.75) (xy 1.45 -1) (xy 2.75 -1) (xy 2.75 -3.75)
+			)
+		)
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.Cu")
+		(uuid "3bd0585b-5724-4077-a400-73873674bd23")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy 2.25 2.85) (xy 2.25 6.35) (xy 4.15 6.35) (xy 4.15 2.85)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Connector_Card.3dshapes/nanoSIM_Hinged_CUI_NSIM-2-C.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
