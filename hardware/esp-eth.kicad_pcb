@@ -9,8 +9,8 @@
 	(paper "A4")
 	(title_block
 		(title "esp-4G-board")
-		(date "2025-07-24")
-		(rev "V0.2.1")
+		(date "2025-07-29")
+		(rev "V0.2.3")
 		(company "LonYu-Eworld")
 	)
 	(layers
@@ -1968,7 +1968,7 @@
 			(uuid "02c014e5-f3ff-40ae-be23-bcdc851c230a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HCTL_HC-TYPE-C-16P-01A.wrl"
+		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18013,7 +18013,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "89271343-1334-43ba-87e3-8b994f52fe57")
 		)
 		(pad "39" smd rect
 			(at -2.9 -0.69 180)
@@ -18022,7 +18022,7 @@
 			(net 1 "GND")
 			(pinfunction "GND")
 			(pintype "passive")
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "5f9b2b95-ab33-4be7-b7e5-0815f997dcd9")
 		)
 		(pad "39" thru_hole circle
 			(at -2.9 0.01 180)
@@ -18035,7 +18035,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "3fad3c70-b981-4a47-b05e-bed8b01f5617")
 		)
 		(pad "39" smd rect
 			(at -2.9 0.71 180)
@@ -18044,7 +18044,7 @@
 			(net 1 "GND")
 			(pinfunction "GND")
 			(pintype "passive")
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "ec033cf5-09d0-41ba-b03e-e88d1a4db2c5")
 		)
 		(pad "39" thru_hole circle
 			(at -2.2 -2.09 180)
@@ -18057,7 +18057,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "9a8731d1-aea6-4eb6-911c-355b89ee64b7")
 		)
 		(pad "39" thru_hole circle
 			(at -2.2 -0.69 180)
@@ -18070,7 +18070,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "95e10bfb-8108-433e-bd00-af40f175490d")
 		)
 		(pad "39" thru_hole circle
 			(at -2.2 0.71 180)
@@ -18083,7 +18083,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "5d9e2ffe-5f4a-43f3-8696-4e9dea7ce581")
 		)
 		(pad "39" smd rect
 			(at -1.5 -2.09 180)
@@ -18092,7 +18092,7 @@
 			(net 1 "GND")
 			(pinfunction "GND")
 			(pintype "passive")
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "ed6849b2-173d-494d-b3ac-6c62f8aa6f3b")
 		)
 		(pad "39" thru_hole circle
 			(at -1.5 -1.39 180)
@@ -18105,7 +18105,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "86299d9b-eb5b-42ac-864a-c61d126ddb59")
 		)
 		(pad "39" smd rect
 			(at -1.5 -0.69 180)
@@ -18114,7 +18114,7 @@
 			(net 1 "GND")
 			(pinfunction "GND")
 			(pintype "passive")
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "07a9b87d-fa4c-4e0f-b2ca-579d37171f57")
 		)
 		(pad "39" smd rect
 			(at -1.5 -0.69 180)
@@ -18125,7 +18125,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "e6bc807c-23f7-4d95-869c-8c4c641df6c0")
 		)
 		(pad "39" thru_hole circle
 			(at -1.5 0.01 180)
@@ -18138,7 +18138,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "0ae98083-71ee-44d0-a138-16ed1dd5b15f")
 		)
 		(pad "39" smd rect
 			(at -1.5 0.71 180)
@@ -18147,7 +18147,7 @@
 			(net 1 "GND")
 			(pinfunction "GND")
 			(pintype "passive")
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "52c84866-35a7-4ad5-918e-5c548f6a8e2a")
 		)
 		(pad "39" thru_hole circle
 			(at -0.8 -2.09 180)
@@ -18160,7 +18160,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "aacd4683-b816-48e1-9c94-b39814291d4e")
 		)
 		(pad "39" thru_hole circle
 			(at -0.8 -0.69 180)
@@ -18173,7 +18173,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "eed22fa8-3f96-4d9d-8a66-5b554b0d1f09")
 		)
 		(pad "39" thru_hole circle
 			(at -0.8 0.71 180)
@@ -18186,7 +18186,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "f2aa6863-1bd2-4ed9-a8fc-a3083a13385b")
 		)
 		(pad "39" smd rect
 			(at -0.1 -2.09 180)
@@ -18195,7 +18195,7 @@
 			(net 1 "GND")
 			(pinfunction "GND")
 			(pintype "passive")
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "9f747273-7e11-4958-9fb9-55b18e89d3d0")
 		)
 		(pad "39" thru_hole circle
 			(at -0.1 -1.39 180)
@@ -18208,7 +18208,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "592b9eb5-c58c-459e-a4b6-2e1ac671e42a")
 		)
 		(pad "39" smd rect
 			(at -0.1 -0.69 180)
@@ -18217,7 +18217,7 @@
 			(net 1 "GND")
 			(pinfunction "GND")
 			(pintype "passive")
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "39db7a12-25c0-432e-901b-0db4f84b1409")
 		)
 		(pad "39" thru_hole circle
 			(at -0.1 0.01 180)
@@ -18230,7 +18230,7 @@
 			(pinfunction "GND")
 			(pintype "passive")
 			(zone_connect 2)
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "31fef4e1-4020-4ae4-bc82-b771dd08da5d")
 		)
 		(pad "39" smd rect
 			(at -0.1 0.71 180)
@@ -18239,7 +18239,7 @@
 			(net 1 "GND")
 			(pinfunction "GND")
 			(pintype "passive")
-			(uuid "ce897d8b-2784-425e-9749-5bb7842df9da")
+			(uuid "694ed789-641d-476c-976b-d0a2f1272bc4")
 		)
 		(embedded_fonts no)
 		(model "${KICAD9_3DMODEL_DIR}/RF_Module.3dshapes/ESP32-WROOM-32U.step"
@@ -30665,15 +30665,15 @@
 			(uuid "6712dd54-b4da-4b48-93ee-f51b67adc6b5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3DMODEL_DIR}/Connector_RJ.3dshapes/RJ45_Hanrun_HR911105A_Horizontal.wrl"
+		(model "${KIPRJMOD}/HR911105A/3FA5886508EE0F8A96381887548C2562.STEP"
 			(offset
-				(xyz 0 0 0)
+				(xyz -3.5 -17.5 12.5)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -33512,7 +33512,7 @@
 			(uuid "e9e31278-513c-47ca-8140-a65f785bdffd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HCTL_HC-TYPE-C-16P-01A.step"
+		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -33520,7 +33520,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
