@@ -680,7 +680,7 @@
       "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "esp-eth.step",
       "svg": "",
       "vrml": ""
     },
