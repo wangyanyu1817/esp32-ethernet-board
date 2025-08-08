@@ -3,3 +3,4 @@ production/backups/*
 
 hardware/esp-eth-backups/*
 hardware/production/backups/*
+ref/*

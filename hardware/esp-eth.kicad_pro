@@ -60,23 +60,7 @@
       ],
       "drc_exclusions": [
         [
-          "clearance|77700000|91375000|02471ae1-250d-433b-936f-e11dd2cf3582|71ebf1c4-b07b-40a0-a3f7-ef4f2c187132",
-          ""
-        ],
-        [
-          "hole_clearance|70012267|70999373|035eba87-5d26-4d51-bbd9-14dc9d14110e|a62e5d79-3c9a-4606-a7e8-2def0800c5cc",
-          ""
-        ],
-        [
-          "hole_clearance|70012267|70999373|4f8b62ef-01b3-46e8-ad66-47301b171b57|a62e5d79-3c9a-4606-a7e8-2def0800c5cc",
-          ""
-        ],
-        [
-          "hole_clearance|70012267|77099373|31dd8d50-5d88-4c81-920e-3848b9804322|b126591e-d5c4-4ec4-be86-aa55fc8d55cb",
-          ""
-        ],
-        [
-          "hole_clearance|70012267|77099373|67bda983-0a9f-43dc-afca-6677a0e4d7c2|b126591e-d5c4-4ec4-be86-aa55fc8d55cb",
+          "courtyards_overlap|71982953|88480000|61dd3a69-734a-4716-9408-81d929787396|67bb99f6-adc3-41ef-a2bb-63bbf4e1e60a",
           ""
         ],
         [
@@ -669,6 +653,10 @@
       {
         "netclass": "+5V",
         "pattern": "/4G-module/+3.8V"
+      },
+      {
+        "netclass": "+5V",
+        "pattern": "/+12V"
       }
     ]
   },
@@ -827,24 +815,8 @@
       "usb-uart"
     ],
     [
-      "2c69892b-43e3-44ab-9afb-fa80c60c8f90",
-      "4G-module"
-    ],
-    [
       "3254562e-5961-4305-9801-65e65ddd1cca",
       "power"
-    ],
-    [
-      "5085d48e-26e2-4565-8dd5-836b0c03f77e",
-      "EC800M-CN-KEY-LED"
-    ],
-    [
-      "7e608890-79ee-4367-b99f-4d6d13aa6747",
-      "SIM"
-    ],
-    [
-      "854a0c42-8378-4ed1-a844-c484ce3bfeab",
-      "ANT"
     ]
   ],
   "text_variables": {}
