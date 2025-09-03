@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "L_CommonModeChoke_TDK_ACT45B-101-2P-TL003")(type "KiCad")(uri "/home/wyy/project/esp32/ultrasound/ultrasound-board/L_CommonModeChoke_TDK_ACT45B-101-2P-TL003.pretty")(options "")(descr ""))
+)
