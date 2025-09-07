@@ -4,6 +4,11 @@
 	(generator_version "9.0")
 	(uuid "8d878243-ce19-4f0b-942d-8c8fdb802f0f")
 	(paper "A4")
+	(title_block
+		(title "esp-ethernet-board")
+		(date "2025-09-07")
+		(rev "V0.2.7")
+	)
 	(lib_symbols
 		(symbol "Connector:RJ45_Hanrun_HR911105A_Horizontal"
 			(exclude_from_sim no)
@@ -2654,6 +2659,107 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "PWR_FLAG_1"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "PWR_FLAG_1_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_1_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3.3VA"
 			(power)
 			(pin_names
@@ -3175,6 +3281,12 @@
 		(uuid "2b8943ae-5689-4cd3-a1f9-35d2081a87bc")
 	)
 	(junction
+		(at 129.54 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2bb3c6c8-cfad-43ac-9154-a745f4fb100b")
+	)
+	(junction
 		(at 63.5 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3245,12 +3357,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7a075d8c-cafa-4e8e-ad26-c6a391d52001")
-	)
-	(junction
-		(at 215.9 105.41)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8f0f7c5e-144f-4a4b-ad6b-377514d07fce")
 	)
 	(junction
 		(at 240.03 44.45)
@@ -3986,16 +4092,6 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 105.41) (xy 201.93 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74b315be-2dc3-41d1-a341-cf6a384ec498")
-	)
-	(wire
-		(pts
 			(xy 157.48 144.78) (xy 157.48 127)
 		)
 		(stroke
@@ -4003,16 +4099,6 @@
 			(type default)
 		)
 		(uuid "77bbb10a-df89-425f-a7b2-fb27361b15e9")
-	)
-	(wire
-		(pts
-			(xy 215.9 105.41) (xy 214.63 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7db5ae3a-d2a9-4e4a-a4f2-e7118354b5dd")
 	)
 	(wire
 		(pts
@@ -4063,6 +4149,16 @@
 			(type default)
 		)
 		(uuid "849ab966-d3a6-4f4c-a0dd-56475e742ed1")
+	)
+	(wire
+		(pts
+			(xy 118.11 147.32) (xy 129.54 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86073263-787a-457d-87f0-f8d110b91c2b")
 	)
 	(wire
 		(pts
@@ -4353,6 +4449,16 @@
 			(type default)
 		)
 		(uuid "ab31ec64-fe6e-43f8-82e5-08c7202ede9c")
+	)
+	(wire
+		(pts
+			(xy 118.11 148.59) (xy 118.11 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abf719a0-9286-42a8-853b-6acc081a49e4")
 	)
 	(wire
 		(pts
@@ -4673,6 +4779,16 @@
 			(type default)
 		)
 		(uuid "e7b5e6a3-0392-4979-b9ee-2e1e4831eadc")
+	)
+	(wire
+		(pts
+			(xy 129.54 147.32) (xy 129.54 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9ba35da-1229-4b4d-9882-6b6015ae0f2c")
 	)
 	(wire
 		(pts
@@ -5186,17 +5302,6 @@
 			(justify right)
 		)
 		(uuid "b6c3874c-a5de-41d6-a580-bbbf67fa52ac")
-	)
-	(hierarchical_label "XTAL1/CLKIN"
-		(shape input)
-		(at 201.93 105.41 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c718ed88-2021-41a7-939f-37dea9d2b185")
 	)
 	(hierarchical_label "RMII_TX_EN"
 		(shape input)
@@ -5715,7 +5820,7 @@
 				)
 			)
 		)
-		(property "Value" "220Ω"
+		(property "Value" "BLM21PG221SN1D,220Ω@100MHz"
 			(at 48.26 31.75 90)
 			(effects
 				(font
@@ -5767,7 +5872,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 129.54 147.32 0)
+		(at 129.54 149.86 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5776,7 +5881,7 @@
 		(dnp no)
 		(uuid "1ec46c8b-73b1-4418-984b-014aa5d84356")
 		(property "Reference" "#PWR032"
-			(at 129.54 153.67 0)
+			(at 129.54 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5785,7 +5890,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 129.54 152.4 0)
+			(at 129.54 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5793,7 +5898,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 147.32 0)
+			(at 129.54 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5802,7 +5907,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 147.32 0)
+			(at 129.54 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5811,7 +5916,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 129.54 147.32 0)
+			(at 129.54 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7609,6 +7714,73 @@
 		)
 	)
 	(symbol
+		(lib_name "PWR_FLAG_1")
+		(lib_id "power:PWR_FLAG")
+		(at 118.11 148.59 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "848cc15b-e07e-4664-89e9-a01701654498")
+		(property "Reference" "#FLG05"
+			(at 118.11 150.495 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 118.11 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 118.11 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 118.11 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "05a28fa1-80df-4d90-b487-85334b6aeb19")
+		)
+		(instances
+			(project ""
+				(path "/b06913bc-442b-428c-ac26-90dff88cc099/e4dcbf40-bf94-45f4-ad5d-09be21ea977d"
+					(reference "#FLG05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3VA")
 		(at 245.11 53.34 0)
 		(unit 1)
@@ -7809,76 +7981,6 @@
 			(project ""
 				(path "/b06913bc-442b-428c-ac26-90dff88cc099/e4dcbf40-bf94-45f4-ad5d-09be21ea977d"
 					(reference "X1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 210.82 105.41 270)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "989e75cb-b075-4b08-baec-dfcdb9482f3f")
-		(property "Reference" "R25"
-			(at 207.264 104.14 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "0R"
-			(at 207.772 106.934 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 210.82 107.188 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 210.82 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 210.82 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "48d204a6-2b08-4c9d-9135-2a219afeef8f")
-		)
-		(pin "2"
-			(uuid "17185fb4-1f6f-4005-a6be-ca92e6081070")
-		)
-		(instances
-			(project "esp-eth"
-				(path "/b06913bc-442b-428c-ac26-90dff88cc099/e4dcbf40-bf94-45f4-ad5d-09be21ea977d"
-					(reference "R25")
 					(unit 1)
 				)
 			)
